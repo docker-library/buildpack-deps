@@ -20,6 +20,7 @@ RUN set -ex; \
 		imagemagick \
 		libbz2-dev \
 		libc6-dev \
+		libcrypt-dev \
 		libcurl4-openssl-dev \
 		libdb-dev \
 		libevent-dev \
