@@ -62,5 +62,13 @@
       "scm",
       ""
     ]
+  },
+  "ubuntu/tenacious": {
+    "suite": "27.04",
+    "variants": [
+      "curl",
+      "scm",
+      ""
+    ]
   }
 }
